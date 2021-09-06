@@ -7,7 +7,7 @@
 * Project
   - [Requirements](https://github.com/codestates/im30project03/wiki/Requirements)
   - [DB Schema](https://github.com/codestates/im30project03/wiki/DB-Schema)
-  - [Flow Chart]()
+  - [Flow Chart](https://github.com/codestates/im30project03/wiki/Flow-Chart)
   - [API Document]()
   - [Wire Frame]()
   - [Landing Page]()
