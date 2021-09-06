@@ -11,9 +11,9 @@
 * Stack: NodeJS, Sequelize, MySQL, Express, JWT
 * Contributions
   - Basic
-     + 
+     + test
   - Back
-     + 
+     + test
 
 ## 이형태 [![position](https://img.shields.io/badge/GITHUB-HTlee1990-9cf?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/HTlee1990)
 * Position: Front-End
@@ -21,9 +21,9 @@
 * Stack: JavaScript, React, React-Hooks, CSS
 * Contributions
   - Basic
-     + 
+     + test
   - Front
-     + 
+     + test
 
 ## 양희진 [![position](https://img.shields.io/badge/GITHUB-xinnni-9cf?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/XINNNI)
 * Position: Front-End
@@ -31,9 +31,9 @@
 * Stack: JavaScript, React, React-Hooks, CSS
 * Contributions
   - Basic
-     + 
+     + test
   - Front
-     + 
+     + test
 
 ## 🎖️전병희 [![position](https://img.shields.io/badge/GITHUB-Mangpha-9cf?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/MANGPHA)
 * Position: Back-End
@@ -41,6 +41,6 @@
 * Stack: NodeJS, Express, Sequelize, MySQL, JWT
 * Contributions
   - Basic
-     + 
+     + test
   - Back
-     + 
+     + test
