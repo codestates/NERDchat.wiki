@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/codestates/im30project03/wiki)
 
 * Team
   - [Team Members](https://github.com/codestates/im30project03/wiki/Team-Members)
