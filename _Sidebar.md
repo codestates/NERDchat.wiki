@@ -9,5 +9,5 @@
   - [DB Schema](https://github.com/codestates/im30project03/wiki/DB-Schema)
   - [Flow Chart](https://github.com/codestates/im30project03/wiki/Flow-Chart)
   - [API Document](https://github.com/codestates/im30project03/wiki/API-Document)
-  - [Wire Frame]()
+  - [Wire Frame](https://github.com/codestates/im30project03/wiki/Wire-Frame)
   - [Landing Page]()
