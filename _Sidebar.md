@@ -10,4 +10,4 @@
   - [Flow Chart](https://github.com/codestates/im30project03/wiki/Flow-Chart)
   - [API Document](https://github.com/codestates/im30project03/wiki/API-Document)
   - [Wire Frame](https://github.com/codestates/im30project03/wiki/Wire-Frame)
-  - [Landing Page]()
+  - [Landing Page](https://github.com/codestates/NERDchat/wiki/Landing-Page)
