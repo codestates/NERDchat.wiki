@@ -1,4 +1,4 @@
-# NERDchat
+# NERDchat 👓️
 
 ## Logo
 
