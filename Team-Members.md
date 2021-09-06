@@ -8,7 +8,7 @@
          
 * Position: Back-End
 * Roles: Team Member
-* Stack: NodeJS, Sequelize, MySQL, Express, JWT
+* Stack: 
 * Contributions
   - Basic
      + test
@@ -18,7 +18,7 @@
 ## 이형태 [![position](https://img.shields.io/badge/GITHUB-HTlee1990-9cf?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/HTlee1990)
 * Position: Front-End
 * Roles: Team Member
-* Stack: JavaScript, React, React-Hooks, CSS
+* Stack: 
 * Contributions
   - Basic
      + test
@@ -28,7 +28,7 @@
 ## 양희진 [![position](https://img.shields.io/badge/GITHUB-xinnni-9cf?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/XINNNI)
 * Position: Front-End
 * Roles: Team Member
-* Stack: JavaScript, React, React-Hooks, CSS
+* Stack: 
 * Contributions
   - Basic
      + test
@@ -38,7 +38,7 @@
 ## 🎖️전병희 [![position](https://img.shields.io/badge/GITHUB-Mangpha-9cf?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/MANGPHA)
 * Position: Back-End
 * Roles: Team Leader
-* Stack: NodeJS, Express, Sequelize, MySQL, JWT
+* Stack: 
 * Contributions
   - Basic
      + test
