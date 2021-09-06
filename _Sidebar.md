@@ -2,7 +2,7 @@
 
 * Team
   - [Team Members](https://github.com/codestates/im30project03/wiki/Team-Members)
-  - [Team Rule]()
+  - [Team Rule](https://github.com/codestates/im30project03/wiki/Team-Rule)
 
 * Project
   - [Requirements]()
