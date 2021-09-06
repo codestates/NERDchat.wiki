@@ -63,8 +63,19 @@
 > * Card.js
 > * Card.css
 
-## 8. Lint 규칙
+## 8. 브랜치 규칙
+
+|종류|사용 패턴|특징|
+|------|---|---|
+|master|master|가장 최신으로 배포된 버전|
+|client|client|client 기본 브랜치|
+|client-dev|client dev|client에 병합|
+|server|server|server 기본 브랜치|
+|server-dev|server dev|server에 병합|
+|feature|feature/branch-name|dev에 병합|
+
+## 9. Lint 규칙
 > * semistandard를 따른다.
 
-## 8. Node Version
+## 10. Node Version
      v14.17.5
