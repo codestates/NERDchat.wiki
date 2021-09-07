@@ -69,10 +69,8 @@
 |------|---|---|
 |master|master|가장 최신으로 배포된 버전|
 |client|client|client 기본 브랜치|
-|client-dev|client dev|client에 병합|
 |server|server|server 기본 브랜치|
-|server-dev|server dev|server에 병합|
-|feature|feature/branch-name|dev에 병합|
+|feature|feature/branch-name|client, server에 병합|
 
 ## 9. Lint 규칙
 > * semistandard를 따른다.
