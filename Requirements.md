@@ -1,4 +1,4 @@
-# Bare minimum requirements
+# 😎Bare minimum requirements😎
 
 ***
 
