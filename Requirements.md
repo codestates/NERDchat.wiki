@@ -1,6 +1,5 @@
 # 😎Bare minimum requirements😎
 
-***
 
 ## 1. Login
 * OAuth 인증 로그인 (Google, FaceBook, Kakao)
@@ -22,8 +21,6 @@
 
 # 💪Advanced requirements💪
 
-***
-
 ## Features
 * 채널에 들어와 있는 유저 검색
 * 유저 리스트
@@ -34,7 +31,6 @@
 
 # 🔥🔥🔥Nightmare requirements🔥🔥🔥
 
-***
 
 * 사용자 위치에 따른 서버에 들어가서 채팅 채널 찾기(언어)
 * 사용 언어 바꾸기 기능
