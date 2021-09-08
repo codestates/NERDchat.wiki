@@ -29,6 +29,7 @@
 ## 5. Task Card
    * [Server/Client] / Title
    > ex) [Server] 게임 카테고리 리스트 api
+   > * Label: BareMinimum Difficulty: ★ E: 1 Server
 
 ## 6. 변수 이름 - Camel-case
 > * clientLogin
