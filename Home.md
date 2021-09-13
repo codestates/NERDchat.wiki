@@ -32,6 +32,8 @@
 
 ![Front_SASS](https://img.shields.io/badge/FRONT-SASS-pink?style=for-the-badge&logo=Sass)
 
+![Front_Styled-Components](https://img.shields.io/badge/FRONT-STYLED%20COMPONENTS-purple?style=for-the-badge&logo=styled-components)
+
 ![Front_Socket.io](https://img.shields.io/badge/FRONT-Socket.io-black?style=for-the-badge&logo=Socket.io)
 
 ![Front_WebRTC](https://img.shields.io/badge/FRONT-WebRTC-orange?style=for-the-badge&logo=WebRTC)
