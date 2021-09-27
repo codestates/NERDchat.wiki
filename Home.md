@@ -48,4 +48,4 @@
 
 ![Back_Redis](https://img.shields.io/badge/BACK-REDIS-DC382D?style=for-the-badge&logo=redis)
 
-![Back_JWT](https://img.shields.io/badge/BACK-JWT-000000?style=for-the-badge&logo=JSON Web Tokens)
+![Back_JWT](https://img.shields.io/badge/BACK-JWT-000000?style=for-the-badge&logo=JSON%20Web%20Tokens)
