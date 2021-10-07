@@ -86,6 +86,6 @@
      + 게임 카테고리 북마크, 목록, 검색 api
      + 친구 목록, 요청 api
      + 채팅방 생성, 목록, 입장, 검색 api
-     + Socket.io, Simple-peer 음성, 텍스트 채팅, DM 기능 구현
+     + 서버 Socket.io 코드, Simple-peer 음성, 텍스트 채팅, DM 기능 구현
      + Redis 유저, 채팅방, DM 캐싱
      + AWS 배포 자동화, HTTPS, 도메인 연결
