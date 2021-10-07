@@ -60,6 +60,7 @@
      + Main Page 구현
      + Main Page 반응형 구현
      + Slide 기능 구현
+     + Nav Bar 구현
      + Dropdown 기능 구현
      + Server Room Page design 
      + Side Bar 구현
