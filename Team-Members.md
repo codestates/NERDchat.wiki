@@ -18,7 +18,10 @@
      + SR 관련 문서작성
      + DB 작성
   - Back
-     + test
+     + 회원가입, 로그인, 로그아웃 api
+     + 소셜 로그인 api
+     + multer를 이용한 이미지 업로드
+     + 이메일인증, 유저프로필 수정 api
 
 ## 이형태 [![position](https://img.shields.io/badge/GITHUB-HTlee1990-9cf?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/HTlee1990)
 * Position: Front-End
