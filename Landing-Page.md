@@ -20,6 +20,9 @@
 
 ![화면 기록 2021-10-12 오후 2 25 08](https://user-images.githubusercontent.com/79839230/136897373-1d425225-1c7b-45fe-856e-e6d2baaae08b.gif)
 
+## Create Room
+
+![화면 기록 2021-10-12 오후 2 47 02](https://user-images.githubusercontent.com/79839230/136899049-7fe0daf4-081a-49f7-a848-247db56c7d4c.gif)
 
 ## Chat, Voice Chat Page
 
