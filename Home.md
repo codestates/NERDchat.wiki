@@ -1,28 +1,32 @@
 # NERDchat
 
 ## Logo
-<img src="https://user-images.githubusercontent.com/79839230/132945747-d75e1792-a210-4a14-92c6-5c4f67e27eea.gif" width="300" height="200" />
-<img src="https://user-images.githubusercontent.com/79839230/132945813-7729507a-275f-41cc-8635-7927839a2bb9.gif" width="300" height="200" />
+<img src="https://user-images.githubusercontent.com/79839230/132945747-d75e1792-a210-4a14-92c6-5c4f67e27eea.gif" width="550" height="400" />
 
 ## About
-병민: 야, 나랑 같이 포아너(For honor) 안 할래?
+👦🏻 : 나랑 같이 포아너(For honor) 안 할래?
 
-형수: 포아너? 그게 뭔데?
+👩🏻: 포아너? 그게 뭔데?
 
-병민: 대전 격투게임… 친구들이랑 같이 하면 재미있을 것 같은데… 같이할 사람을 찾기가 힘들어 ㅠㅠ
+👦🏻: 대전 격투 게임. 친구들이랑 하면 재미있을 것 같은데, 같이 할 사람을 찾기가 힘들어!
 
-형수: 야, 너드챗 몰라?
+👩🏻: 야, 너드챗 몰라?
 
-병민: 너드챗???
+👦🏻: 너드챗?
 
+**NERDchat**은 **인기**, **비인기 관계 없이**, **나와 같은 게임을 하는 게이머**들을 찾을 수 있습니다.
 
-### NERDchat은 인기 게임과 비인기 게임에 관계없이, 나와 같은 게임을 하는 게이머들을 찾을 수 있습니다.
-### NERDchat은 다른 게이머들과 음성, 채팅 모두 가능합니다.
-##  쓸쓸히 혼자 게임했던 너드 게이머님들, NERDchat으로 오세요! 🎮
+다른 게이머들과 **음성**, **텍스트 채팅**이 가능합니다. 마음에 드는 게이머를 만났나요? 그렇다면 **친구 추가**와 **DM**을 날려 보세요!
 
-***
+친구가 맺어지면 언제든지 같이 대화를 나눌 수 있습니다.
 
-## Stack
+혼자 쓸쓸히 게임에 접속했던 너드 게이머 님, 이제 **다양한 사람들**을 만나 게임 플레이를 즐겨 보세요.
+
+# **NERDchat이 궁금하다면 지금 바로 [Join Us!](https://nerdchat.link)**
+
+# Stack
+
+![Web_App_Reference_Architecture_3](https://user-images.githubusercontent.com/79839230/136819504-ca5d0090-c314-40be-82e8-3ea12cc35529.png)
 
 ### Front
 
