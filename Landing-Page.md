@@ -1,4 +1,3 @@
-Landing Page
 
 ## Main Page
 ![화면 기록 2021-10-12 오전 11 26 20](https://user-images.githubusercontent.com/79839230/136881776-5f031925-05de-4bc9-b91c-8e67be7b8772.gif)
