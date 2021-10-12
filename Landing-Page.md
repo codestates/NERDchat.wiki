@@ -18,7 +18,14 @@
 
 ## Server Room Page
 
+![화면 기록 2021-10-12 오후 2 25 08](https://user-images.githubusercontent.com/79839230/136897373-1d425225-1c7b-45fe-856e-e6d2baaae08b.gif)
+
+
 ## Chat, Voice Chat Page
+
+![화면 기록 2021-10-12 오후 2 38 33](https://user-images.githubusercontent.com/79839230/136898434-b3c8a02f-3421-4753-97ef-af510f977962.gif)
+
+![친추동영상](https://user-images.githubusercontent.com/79839230/136897357-37fa67c4-891b-4d97-b01b-f4ffb4f6df04.gif)
 
 ## My Page
 ![My Page](https://user-images.githubusercontent.com/79839230/136880580-664ffce4-b156-4dee-9031-1f2850a8e3b9.gif)
