@@ -37,6 +37,7 @@
   - Front
      + 모달 기능 구현
      + 로그인(Login, OAuth-Login, Logout, SignUp) 구현
+     + customHook을 이용한 무한스크롤 구현
      + Dropdown기능 구현
      + Socket.io 채팅 기능, 채팅방 초대 기능,친구요청메시지 기능, 현재인원 기능, 유저정보모달 기능 구현
      + Sidebar 컴포넌트 구현
