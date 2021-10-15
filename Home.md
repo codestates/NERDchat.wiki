@@ -1,9 +1,9 @@
 # NERDchat
 
-## Logo
+# Logo
 <img src="https://user-images.githubusercontent.com/79839230/132945747-d75e1792-a210-4a14-92c6-5c4f67e27eea.gif" width="550" height="400" />
 
-## About
+# About
 👦🏻 : 나랑 같이 포아너(For honor) 안 할래?
 
 👩🏻: 포아너? 그게 뭔데?
