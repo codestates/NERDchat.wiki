@@ -28,7 +28,7 @@
 
 ![Web_App_Reference_Architecture_3](https://user-images.githubusercontent.com/79839230/136819504-ca5d0090-c314-40be-82e8-3ea12cc35529.png)
 
-### Front
+## Front
 
 ![Front_React](https://img.shields.io/badge/FRONT-REACT-61DAFB?style=for-the-badge&logo=react)
 
@@ -40,7 +40,7 @@
 
 ![Front_WebRTC](https://img.shields.io/badge/FRONT-WebRTC-333333?style=for-the-badge&logo=WebRTC)
 
-### Back
+## Back
 
 ![Back_NodeJS](https://img.shields.io/badge/BACK-NODE.JS-339933?style=for-the-badge&logo=node.js)
 
