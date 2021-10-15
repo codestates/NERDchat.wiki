@@ -30,7 +30,11 @@
 
 ![화면 기록 2021-10-12 오후 2 38 33](https://user-images.githubusercontent.com/79839230/136898434-b3c8a02f-3421-4753-97ef-af510f977962.gif)
 
-![친추동영상](https://user-images.githubusercontent.com/79839230/136897357-37fa67c4-891b-4d97-b01b-f4ffb4f6df04.gif)
+![화면 기록 2021-10-16 오전 6 26 00](https://user-images.githubusercontent.com/79839230/137556935-09cf65c3-e662-4624-b288-a83eb76eb3f4.gif)
+
+![화면 기록 2021-10-16 오전 6 40 17](https://user-images.githubusercontent.com/79839230/137556937-36fcc0bc-ffd1-4776-b7be-6e7ccc6b4944.gif)
+
+![화면 기록 2021-10-16 오전 6 42 49](https://user-images.githubusercontent.com/79839230/137556940-4038cf99-83a1-4ef0-a660-886ded56d665.gif)
 
 ## My Page
 ![My Page](https://user-images.githubusercontent.com/79839230/136880580-664ffce4-b156-4dee-9031-1f2850a8e3b9.gif)
