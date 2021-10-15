@@ -1,5 +1,6 @@
 # Wire Frame
-[Link](https://miro.com/app/board/o9J_ly5E2eE=/)
+
+## [Wire Frame Link](https://miro.com/app/board/o9J_ly5E2eE=/)
 
 ![NERD wireframe1](https://user-images.githubusercontent.com/78544031/135284095-4bde22fe-4728-434c-82a5-2ade61594d9c.jpeg)
 ![NERD wireframe2](https://user-images.githubusercontent.com/78544031/135284016-ddd14395-2107-498d-ad5f-62f7031eb3c1.jpeg)
