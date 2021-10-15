@@ -63,14 +63,14 @@
   - Front
      + Main Page 구현
      + Main Page 반응형 구현
-     + Slide 기능 구현
+     + Main Page Slide 기능 구현
      + Nav Bar 구현
      + Dropdown 기능 구현
-     + Server Room Page design 
-     + Side Bar 구현
+     + Server Room Page, sign up modal, login modal design 
+     + Side Bar component, online, friends list 기능 구현
      + Socket.io, 현재 인원, 텍스트 채팅, DM 기능 구현
-     + Chat Page 구현
-     + Simple-peer 음성 채팅 기능 구현
+     + webRTC 음성 채팅 기능 구현
+     + Main Chat Page 구현
      + My Page 구현
      + Spinner 구현
 
